@@ -4,3 +4,7 @@ coverage/
 dist/
 *.log
 /generated/prisma
+/TASK_WORKFLOWS.md
+/AUTHENTICATION_WORKFLOW.md
+/REDIS_WORKFLOW.md
+/ROLE_BASED_ACCESS_CONTROL.md
